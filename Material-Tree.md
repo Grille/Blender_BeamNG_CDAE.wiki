@@ -4,7 +4,18 @@ There are some nodes included to help with that, also to be correctly parsed you
 Here is an example material tree:
 <img alt="Cap_tree" src="https://github.com/user-attachments/assets/0e4e2392-0142-403b-aab8-8dcc242eb9f7" />
 
-The tree is parsed backwrds from the `MaterialOutput` node.
+The tree is parsed backwards from the `MaterialOutput` node.
+## Nodes
+### `BNG Material`
+Adds some advanced shader settings and finishes the material to look correct in blender.
+This node can usually be omitted if you don’t use transparency.
+### 'BNG Stage Mix'
+Mixes 2 shaders together, you can mix up to 4 shaders by chaining this node.
+Base expects either a shader (like `BNG BDSF 1.5`) or the output of another `BNG Stage Mix` node.
+Overlay only accepts shaders.
+
+
+
 
 
 <img alt="Cap0" src="https://github.com/user-attachments/assets/20a92260-5f6d-4c90-8a55-e4e379b33eec" />
