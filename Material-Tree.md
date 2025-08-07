@@ -21,6 +21,9 @@ Mixes 2 shaders together, you can mix up to 4 shaders by chaining this node.
 ### `BNG BSDF 1.5`
 Represents a BeamNG PBR Shader
 
+### `BNG Factor` & `BNG Factor (Color)`
+Used to add the factor/scaling component when using a texture.
+
 ### `BNG Detail Color`
 Enables the color detail layer.
 Must feed directly into a shader nodes `Base Color` socket
@@ -29,7 +32,8 @@ Must feed directly into a shader nodes `Base Color` socket
 Enables the normal detail layer.
 Must feed directly into a shader nodes `Normal` socket
 
-## `BNG Detail UV Scale`
+### `BNG Detail UV Scale`
+Used to add the UV scaling of the BeamNG detail layers, both layers for color and normal must use the same scaling.
 <img alt="CaptureScaleTree" src="https://github.com/user-attachments/assets/654221d0-bc87-4276-80b4-d7182dab96ab" />
 
 <img alt="Cap0" src="https://github.com/user-attachments/assets/20a92260-5f6d-4c90-8a55-e4e379b33eec" />
