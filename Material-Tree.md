@@ -29,6 +29,9 @@ Must feed directly into a shader nodes `Base Color` socket
 Enables the normal detail layer.
 Must feed directly into a shader nodes `Normal` socket
 
+## `BNG Detail UV Scale`
+<img width="1387" height="501" alt="CaptureScaleTree" src="https://github.com/user-attachments/assets/654221d0-bc87-4276-80b4-d7182dab96ab" />
+
 <img alt="Cap0" src="https://github.com/user-attachments/assets/20a92260-5f6d-4c90-8a55-e4e379b33eec" />
 <img alt="Cap2" src="https://github.com/user-attachments/assets/58e2d0bf-a766-4799-bbb6-7f8340d31c46" />
 
