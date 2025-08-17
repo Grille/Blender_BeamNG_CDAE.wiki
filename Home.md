@@ -21,7 +21,7 @@ Important differences to Blender’s built-in exporter:
 
 ## Installation
 
-1. Download the latest [released `grille_beamng_cdae.zip`](https://github.com/Grille/Blender_BeamNG_CDAE/releases).
+1. Download the latest released [`grille_beamng_cdae.zip`](https://github.com/Grille/Blender_BeamNG_CDAE/releases).
 2. Install in Blender:
 
    * `Edit → Preferences → Add-ons → Install`
