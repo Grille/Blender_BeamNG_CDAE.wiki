@@ -57,6 +57,9 @@ Roles define how an object is treated during export. Examples:
 * **AutoBillboard** – automatically generated billboard.
 * **NullDetail** – size in pixels at which the game will stop rendering the object.
 
+### Args
+* **LOD Size (PX)** - Size in pixels at which the object will swap to the next level of detail, the bigger the number the sooner it will drop to the next LOD
+
 ---
 
 ## Feedback
