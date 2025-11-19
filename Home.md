@@ -30,7 +30,7 @@ Important differences to Blender’s built-in exporter:
 
 ---
 
-## Export Modes
+## Build Modes
 
 ### Flat Dump
 
@@ -38,17 +38,20 @@ Important differences to Blender’s built-in exporter:
 * Ignores **Roles** such as LODs and collision meshes.
 * Produces a basic DAE that should be visible ingame as long as the objects have mesh data.
 
-### Collada Node Tree
+### Blender Hierarchy
+* Uses Blender object hierarchy like in the legacy Collada addon.
+
+### Collada Node Tree *(Roles)*
 
 * Builds a full BeamNG-style node hierarchy based on object **Roles**.
 * Requires that **every selected object** has its Role properly set.
-* The default Role is **Mesh**.
 
 ---
 
 ## Roles
 
-Roles define how an object is treated during export. Examples:
+Roles define how an object is treated during export.\
+A `Build Mode` that uses Roles must be selected for these to take effect.
 
 * **Generic** – manual placement in the node hierarchy.
 * **Mesh** – visible geometry.
