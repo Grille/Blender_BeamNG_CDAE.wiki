@@ -26,11 +26,9 @@ Used to add the factor/scaling component when using a texture.
 
 ### `BNG Detail Color`
 Enables the color detail layer.
-Must feed directly into a shader nodes `Base Color` socket
 
 ### `BNG Detail Normal`
 Enables the normal detail layer.
-Must feed directly into a shader nodes `Normal` socket
 
 ### `BNG Detail UV Scale`
 Used to add the UV scaling of the BeamNG detail layers, both layers for color and normal must use the same scaling.
